@@ -4,155 +4,323 @@
 # 可选字段(按需添加): vocab([{term, gloss}])、syntax、background
 blocks: 38   # 原文段落数,build 时校验
 paragraphs:
-  - id: 1
-    status: todo
-    ja: ""
-    point: ""
-  - id: 2
-    status: todo
-    ja: ""
-    point: ""
-  - id: 3
-    status: todo
-    ja: ""
-    point: ""
-  - id: 4
-    status: todo
-    ja: ""
-    point: ""
-  - id: 5
-    status: todo
-    ja: ""
-    point: ""
-  - id: 6
-    status: todo
-    ja: ""
-    point: ""
-  - id: 7
-    status: todo
-    ja: ""
-    point: ""
-  - id: 8
-    status: todo
-    ja: ""
-    point: ""
-  - id: 9
-    status: todo
-    ja: ""
-    point: ""
-  - id: 10
-    status: todo
-    ja: ""
-    point: ""
-  - id: 11
-    status: todo
-    ja: ""
-    point: ""
-  - id: 12
-    status: todo
-    ja: ""
-    point: ""
-  - id: 13
-    status: todo
-    ja: ""
-    point: ""
-  - id: 14
-    status: todo
-    ja: ""
-    point: ""
-  - id: 15
-    status: todo
-    ja: ""
-    point: ""
-  - id: 16
-    status: todo
-    ja: ""
-    point: ""
-  - id: 17
-    status: todo
-    ja: ""
-    point: ""
-  - id: 18
-    status: todo
-    ja: ""
-    point: ""
-  - id: 19
-    status: todo
-    ja: ""
-    point: ""
-  - id: 20
-    status: todo
-    ja: ""
-    point: ""
-  - id: 21
-    status: todo
-    ja: ""
-    point: ""
-  - id: 22
-    status: todo
-    ja: ""
-    point: ""
-  - id: 23
-    status: todo
-    ja: ""
-    point: ""
-  - id: 24
-    status: todo
-    ja: ""
-    point: ""
-  - id: 25
-    status: todo
-    ja: ""
-    point: ""
-  - id: 26
-    status: todo
-    ja: ""
-    point: ""
-  - id: 27
-    status: todo
-    ja: ""
-    point: ""
-  - id: 28
-    status: todo
-    ja: ""
-    point: ""
-  - id: 29
-    status: todo
-    ja: ""
-    point: ""
-  - id: 30
-    status: todo
-    ja: ""
-    point: ""
-  - id: 31
-    status: todo
-    ja: ""
-    point: ""
-  - id: 32
-    status: todo
-    ja: ""
-    point: ""
-  - id: 33
-    status: todo
-    ja: ""
-    point: ""
-  - id: 34
-    status: todo
-    ja: ""
-    point: ""
-  - id: 35
-    status: todo
-    ja: ""
-    point: ""
-  - id: 36
-    status: todo
-    ja: ""
-    point: ""
-  - id: 37
-    status: todo
-    ja: ""
-    point: ""
-  - id: 38
-    status: todo
-    ja: ""
-    point: ""
+- id: 1
+  status: draft
+  ja: |
+    序論（3.1節）
+  point: |
+    3.1節「序論」に関する追加文献の見出しである。
+- id: 2
+  status: draft
+  ja: |
+    本章のテーマの多くは、アメリカ世論調査学会（AAPOR）の近年の会長講演、例えば Dillman (2002)、Newport (2011)、Santos (2014)、Link (2015) でも繰り返し取り上げられている。
+  point: |
+    本章のテーマはAAPORの歴代会長講演でも論じられている。
+    「AAPOR」は米国の世論調査研究者の代表的な学会である。
+  vocab:
+    - {term: "presidential address", gloss: "会長講演"}
+    - {term: "echo", gloss: "繰り返し取り上げる、反響する"}
+- id: 3
+  status: draft
+  ja: |
+    サーベイ調査とインデプス・インタビューの違いについての詳細は、Small (2009) を参照のこと。インデプス・インタビューに関連するのが、エスノグラフィーと呼ばれる一群のアプローチである。エスノグラフィー研究では、研究者は一般に、参加者の自然な環境の中で参加者とはるかに長い時間を過ごす。エスノグラフィーとインデプス・インタビューの違いについての詳細は Jerolmack and Khan (2014) を、デジタル・エスノグラフィーについての詳細は Pink et al. (2015) を参照のこと。
+  point: |
+    サーベイとインタビュー、インタビューとエスノグラフィーの違いに関する文献案内である。
+    「エスノグラフィー」は現場で長時間を過ごし、人々の生活や文化を観察・記述する方法である。
+  vocab:
+    - {term: "ethnography", gloss: "エスノグラフィー"}
+    - {term: "digital ethnography", gloss: "デジタル・エスノグラフィー"}
+- id: 4
+  status: draft
+  ja: |
+    私によるサーベイ調査の歴史の説明はあまりに簡潔すぎて、これまでに起きた多くの興味深い発展を含めることができていない。より詳しい歴史的背景については、Smith (1976)、Converse (1987)、Igo (2008) を参照のこと。サーベイ調査の3つの時代という考え方についての詳細は、Groves (2011) と Dillman, Smyth, and Christian (2008)（3つの時代の区分がやや異なる）を参照のこと。
+  point: |
+    サーベイ調査の歴史と「3つの時代」の考え方に関する文献案内である。
+  vocab:
+    - {term: "historical background", gloss: "歴史的背景"}
+- id: 5
+  status: draft
+  ja: |
+    Groves and Kahn (1979) は、対面調査と電話調査を詳細に直接比較することで、サーベイ調査の第一の時代から第二の時代への移行の内側を垣間見せてくれる。(???) は、RDD抽出法の歴史的発展を振り返っている。
+  point: |
+    第一の時代から第二の時代への移行（対面と電話の比較）と、RDDの歴史に関する文献である。
+    「(???)」は原文で引用情報が欠落している箇所である。
+  vocab:
+    - {term: "head-to-head comparison", gloss: "直接比較"}
+    - {term: "offer a peek inside", gloss: "内側を垣間見せる"}
+- id: 6
+  status: draft
+  ja: |
+    社会の変化に応じてサーベイ調査が過去にどのように変化してきたかについての詳細は、Tourangeau (2004)、(???)、Couper (2011) を参照のこと。
+  point: |
+    社会の変化に応じたサーベイ調査の変化に関する文献案内である。
+- id: 7
+  status: draft
+  ja: |
+    尋ねることと観察すること（3.2節）
+  point: |
+    3.2節「尋ねることと観察すること」に関する追加文献の見出しである。
+- id: 8
+  status: draft
+  ja: |
+    尋ねることと観察することの長所と短所は、心理学者（例えば Baumeister, Vohs, and Funder (2007)）や社会学者（例えば Jerolmack and Khan (2014); Maynard (2014); Cerulo (2014); Vaisey (2014); Jerolmack and Khan (2014)）によって議論されてきた。尋ねることと観察することの違いは経済学でも生じており、そこでは研究者は表明選好と顕示選好について語る。例えば、研究者は回答者にアイスクリームを食べるのとジムに行くのとどちらが好きかを尋ねることもできるし（表明選好）、人々がどのくらいの頻度でアイスクリームを食べ、ジムに行くかを観察することもできる（顕示選好）。経済学では、Hausman (2012) に述べられているように、ある種の表明選好データに対して深い懐疑がある。
+  point: |
+    尋ねることと観察することの違いは、経済学では「表明選好」と「顕示選好」の違いに対応する。
+    「表明選好」は質問への回答で示される好み、「顕示選好」は実際の選択行動から明らかになる好みである。
+  vocab:
+    - {term: "stated preferences", gloss: "表明選好"}
+    - {term: "revealed preferences", gloss: "顕示選好"}
+- id: 9
+  status: draft
+  ja: |
+    これらの議論の主要なテーマの一つは、報告された行動が常に正確とは限らないということである。しかし第2章で述べたように、ビッグデータソースも正確ではないかもしれず、関心のある標本について収集されていないかもしれず、研究者がアクセスできないかもしれない。したがって、状況によっては、報告された行動も有用でありうると私は考える。さらに、これらの議論の第二の主要なテーマは、感情、知識、期待、意見についての報告が常に正確とは限らないということである。しかし、これらの内的状態についての情報が研究者に必要とされる場合――何らかの行動を説明するのを助けるためであれ、説明されるべき対象そのものとしてであれ――、尋ねることが適切でありうる。もちろん、質問によって内的状態について知ることには問題がありうる。回答者自身が自分の内的状態に気づいていないことがあるからである（Nisbett and Wilson 1977）。
+  point: |
+    報告された行動や内的状態は常に正確ではないが、ビッグデータにも限界があるため、尋ねることは依然として有用でありうる。ただし本人が自分の内的状態に気づいていない場合もある。
+  vocab:
+    - {term: "reported behavior", gloss: "報告された行動"}
+    - {term: "internal states", gloss: "内的状態"}
+- id: 10
+  status: draft
+  ja: |
+    総調査誤差（3.3節）
+  point: |
+    3.3節「総調査誤差」に関する追加文献の見出しである。
+- id: 11
+  status: draft
+  ja: |
+    Groves (2004) の第1章は、総調査誤差の枠組みを記述するためにサーベイ研究者が用いる、時に一貫しない用語を見事に整理している。総調査誤差の枠組みについての一冊の本としての扱いは Groves et al. (2009) を、歴史的概観は Groves and Lyberg (2010) を参照のこと。
+  point: |
+    総調査誤差の枠組みの用語整理・体系的解説・歴史に関する文献案内である。
+  vocab:
+    - {term: "reconcile", gloss: "（食い違いを）調整・整理する"}
+    - {term: "terminology", gloss: "用語"}
+- id: 12
+  status: draft
+  ja: |
+    誤差をバイアスと分散に分解するという考え方は機械学習でも登場する。例えば Hastie, Tibshirani, and Friedman (2009) の7.3節を参照のこと。このことから、研究者はしばしば「バイアス・分散トレードオフ」について語る。
+  point: |
+    誤差のバイアスと分散への分解は機械学習でも「バイアス・分散トレードオフ」として知られている。
+  vocab:
+    - {term: "decompose", gloss: "分解する"}
+    - {term: "bias-variance trade-off", gloss: "バイアス・分散トレードオフ"}
+- id: 13
+  status: draft
+  ja: |
+    表象に関しては、無回答と無回答バイアスの問題への優れた入門として、全米研究評議会の報告書『Nonresponse in Social Science Surveys: A Research Agenda』(2013) がある。もう一つの有用な概観は Groves (2006) によって提供されている。また、Journal of Official Statistics、Public Opinion Quarterly、Annals of the American Academy of Political and Social Science では、無回答をテーマにした特集号がまるごと刊行されている。最後に、回答率の計算方法には実際には多くの異なるものがあり、これらのアプローチはアメリカ世論調査学会（AAPOR）の報告書で詳しく説明されている (???)。
+  point: |
+    無回答と無回答バイアスに関する入門的報告書・概観・特集号、および回答率の計算方法に関する文献案内である。
+  vocab:
+    - {term: "special issue", gloss: "特集号"}
+    - {term: "research agenda", gloss: "研究課題（の一覧）"}
+- id: 14
+  status: draft
+  ja: |
+    1936年の『リテラリー・ダイジェスト』の調査についての詳細は、Bryson (1976)、Squire (1988)、Cahalan (1989)、Lusinchi (2012) を参照のこと。場当たり的なデータ収集を戒める寓話としてのこの調査についての別の議論は、Gayo-Avello (2011) を参照のこと。1936年、George Gallupはより洗練された形の標本抽出を用い、はるかに小さな標本でより正確な推定値を得ることができた。『リテラリー・ダイジェスト』に対するGallupの成功は、サーベイ調査の発展における画期的な出来事であった。このことは Converse (1987) の第3章、Ohmer (2006) の第4章、Igo (2008) の第3章に述べられている。
+  point: |
+    1936年にGallupは小さな標本でより正確な予測を行い、『リテラリー・ダイジェスト』に勝った。これはサーベイ調査の発展における画期的な出来事である。
+    原文の "@converse_survey_1987"、"@igo_averaged_2008" は引用キーの変換漏れで、それぞれ Converse (1987)、Igo (2008) を指す。
+  vocab:
+    - {term: "milestone", gloss: "画期的な出来事、節目"}
+- id: 15
+  status: draft
+  ja: |
+    測定に関しては、質問票を設計するための優れた最初の資料は Bradburn, Sudman, and Wansink (2004) である。より発展的な扱いについては、態度に関する質問に特に焦点を当てた Schuman and Presser (1996) と、より一般的な Saris and Gallhofer (2014) を参照のこと。測定へのやや異なるアプローチが心理測定学でとられており、(???) に述べられている。プリテストについての詳細は Presser and Blair (1994)、Presser et al. (2004)、Groves et al. (2009) の第8章にある。サーベイ実験についての詳細は Mutz (2011) を参照のこと。
+  point: |
+    質問票設計（入門・発展）、心理測定学、プリテスト、サーベイ実験に関する文献案内である。
+    「心理測定学」は心理的特性を測定する尺度の理論と方法を扱う分野である。
+  vocab:
+    - {term: "psychometrics", gloss: "心理測定学"}
+    - {term: "pretesting", gloss: "プリテスト"}
+- id: 16
+  status: draft
+  ja: |
+    コストに関しては、調査コストと調査誤差の間のトレードオフについての古典的な一冊の本は Groves (2004) である。
+  point: |
+    調査コストと誤差のトレードオフに関する古典は Groves (2004) である。
+- id: 17
+  status: draft
+  ja: |
+    誰に尋ねるか（3.4節）
+  point: |
+    3.4節「誰に尋ねるか」に関する追加文献の見出しである。
+- id: 18
+  status: draft
+  ja: |
+    標準的な確率抽出と推定についての古典的な本としては、Lohr (2009)（より入門的）と Särndal, Swensson, and Wretman (2003)（より発展的）の2冊がある。事後層化とその関連手法についての古典的な本は Särndal and Lundström (2005) である。デジタル時代のいくつかの状況では、研究者は非回答者についてかなり多くのことを知っているが、これは過去にはあまりなかったことである。Kalton and Flores-Cervantes (2003) や Smith (2011) が述べているように、研究者が非回答者についての情報をもっている場合には、異なる形の無回答調整が可能になる。
+  point: |
+    確率抽出・推定・事後層化の古典的教科書の案内である。デジタル時代には非回答者の情報が得られることがあり、それを使った無回答調整が可能になる。
+  vocab:
+    - {term: "nonrespondents", gloss: "非回答者"}
+    - {term: "nonresponse adjustment", gloss: "無回答調整"}
+- id: 19
+  status: draft
+  ja: |
+    W. Wang et al. (2015) のXbox研究は、事後層化付きマルチレベル回帰（「Mr. P.」）と呼ばれる手法を用いている。この手法により、研究者は非常に多くのグループがある場合でもグループ平均を推定することができる。この手法による推定値の質については議論もあるが、探究する価値のある有望な領域のように思われる。この手法は Park, Gelman, and Bafumi (2004) で初めて用いられ、その後も利用と議論が続いている（Gelman 2007; Lax and Phillips 2009; Pacheco 2011; Buttice and Highton 2013; Toshkov 2015）。個人の重みとグループの重みのつながりについての詳細は、Gelman (2007) を参照のこと。
+  point: |
+    Mr. P.（MRP）は多数のグループでも平均を推定できる有望な手法であり、その起源と議論に関する文献案内である。
+  vocab:
+    - {term: "multilevel regression and post-stratification", gloss: "事後層化付きマルチレベル回帰（MRP）"}
+- id: 20
+  status: draft
+  ja: |
+    ウェブ調査の重み付けに対する他のアプローチについては、Schonlau et al. (2009)、Bethlehem (2010)、Valliant and Dever (2011) を参照のこと。オンライン・パネルは確率抽出と非確率抽出のどちらも用いることができる。オンライン・パネルについての詳細は Callegaro et al. (2014) を参照のこと。
+  point: |
+    ウェブ調査の重み付けとオンライン・パネル（確率・非確率のどちらもありうる）に関する文献案内である。
+  vocab:
+    - {term: "web survey", gloss: "ウェブ調査"}
+- id: 21
+  status: draft
+  ja: |
+    確率標本と非確率標本が同程度の質の推定値をもたらすことを見出した研究者もいる（Ansolabehere and Schaffner 2014）が、非確率標本の方が劣ることを見出した比較もある（Malhotra and Krosnick 2007; Yeager et al. 2011）。こうした違いの一つの理由として考えられるのは、非確率標本が時とともに改善してきたことである。非確率抽出法についてのより悲観的な見方については、AAPORの非確率抽出に関するタスクフォース（Baker et al. 2013）を参照のこと。また、要約報告書に続くコメンタリーも読むことを勧める。
+  point: |
+    確率標本と非確率標本の比較結果は研究によって異なり、非確率標本の改善が一因かもしれない。悲観的な見方としてAAPORのタスクフォース報告がある。
+  vocab:
+    - {term: "pessimistic", gloss: "悲観的な"}
+    - {term: "task force", gloss: "タスクフォース、特別作業部会"}
+    - {term: "commentary", gloss: "論評、コメンタリー"}
+- id: 22
+  status: draft
+  ja: |
+    どのように尋ねるか（3.5節）
+  point: |
+    3.5節「新しい質問の方法」に関する追加文献の見出しである。
+- id: 23
+  status: draft
+  ja: |
+    Conrad and Schober (2008) は『Envisioning the Survey Interview of the Future（未来の調査面接を構想する）』と題された編著であり、質問することの未来についてさまざまな視点を提供している。Couper (2011) も同様のテーマを扱っており、Schober et al. (2015) は、新しい環境に合わせたデータ収集方法がより質の高いデータをもたらしうることを示す良い例を提供している。Schober and Conrad (2015) は、社会の変化に合わせてサーベイ調査のプロセスを調整し続けることについて、より一般的な議論を展開している。
+  point: |
+    質問することの未来と、新しい環境に合わせたデータ収集方法に関する文献案内である。
+  vocab:
+    - {term: "edited volume", gloss: "編著、論文集"}
+    - {term: "envision", gloss: "構想する、心に描く"}
+- id: 24
+  status: draft
+  ja: |
+    Tourangeau and Yan (2007) はセンシティブな質問における社会的望ましさバイアスの問題をレビューしており、Lind et al. (2013) は、コンピュータによる面接で人々がよりセンシティブな情報を開示するかもしれないいくつかの理由を挙げている。調査への参加率を高めるうえでの人間の面接者の役割についての詳細は、Maynard and Schaeffer (1997)、Maynard, Freese, and Schaeffer (2010)、Conrad et al. (2013)、Schaeffer et al. (2013) を参照のこと。混合モード調査についての詳細は、Dillman, Smyth, and Christian (2014) を参照のこと。
+  point: |
+    社会的望ましさバイアス、コンピュータによる面接での開示、面接者の役割、混合モード調査に関する文献案内である。
+    「混合モード調査」はウェブ・郵送・電話など複数の調査モードを組み合わせる調査である。
+  vocab:
+    - {term: "disclose", gloss: "開示する"}
+    - {term: "mixed-mode survey", gloss: "混合モード調査"}
+- id: 25
+  status: draft
+  ja: |
+    Stone et al. (2007) は、経験サンプリング法（EMA）とその関連手法について一冊の本として扱っている。
+  point: |
+    EMAの体系的な解説書は Stone et al. (2007) である。
+- id: 26
+  status: draft
+  ja: |
+    調査を参加者にとって楽しく価値ある体験にするためのさらなる助言については、テイラード・デザイン法に関する研究（Dillman, Smyth, and Christian 2014）を参照のこと。社会科学の調査にFacebookアプリを用いたもう一つの興味深い例については、Bail (2015) を参照のこと。
+  point: |
+    調査を参加者にとって良い体験にするための「テイラード・デザイン法」と、Facebookアプリを使った調査の例に関する文献案内である。
+  vocab:
+    - {term: "Tailored Design Method", gloss: "テイラード・デザイン法（Dillmanらの調査設計法）"}
+- id: 27
+  status: draft
+  ja: |
+    ビッグデータソースと連結されたサーベイ（3.6節）
+  point: |
+    3.6節「ビッグデータと連結されたサーベイ」に関する追加文献の見出しである。
+- id: 28
+  status: draft
+  ja: |
+    Judson (2007) は、調査と行政データを組み合わせるプロセスを「情報統合」と表現し、このアプローチのいくつかの利点を論じるとともに、いくつかの例も示している。
+  point: |
+    調査と行政データの組み合わせは「情報統合」とも呼ばれる。
+  vocab:
+    - {term: "information integration", gloss: "情報統合"}
+- id: 29
+  status: draft
+  ja: |
+    エンリッチド・アスキングに関しては、投票を検証しようとする以前の試みが数多くある。その文献の概観については、Belli et al. (1999)、Ansolabehere and Hersh (2012)、Hanmer, Banks, and White (2014)、Berent, Krosnick, and Lupia (2016) を参照のこと。Ansolabehere and Hersh (2012) で示された結果に対するより懐疑的な見方については、Berent, Krosnick, and Lupia (2016) を参照のこと。
+  point: |
+    投票の検証（自己報告と記録の照合）に関する先行研究と、Ansolabehere and Hersh (2012) への懐疑的な見方の文献案内である。
+  vocab:
+    - {term: "validate", gloss: "検証する"}
+- id: 30
+  status: draft
+  ja: |
+    AnsolabehereとHershはCatalistのデータの質に勇気づけられたが、他の商業ベンダーの評価はそれほど好意的ではなかったことに注意することが重要である。Pasek et al. (2014) は、調査のデータをMarketing Systems Groupの消費者ファイル（それ自体がAcxiom、Experian、InfoUSAの3社のデータを統合したもの）と比較したところ、質が低いことを見出した。つまり、データファイルは研究者が正しいと期待した調査回答と一致せず、消費者ファイルは多数の質問についてデータが欠損しており、その欠損パターンは調査で報告された値と相関していた（言い換えれば、欠損はランダムではなく系統的であった）。
+  point: |
+    商業データの質はベンダーによって異なり、別の研究では調査回答との不一致や系統的な欠損が見つかった。
+    「系統的な欠損」は、データの欠け方が特定の特性と関連しておりランダムでないことである。
+  vocab:
+    - {term: "commercial vendor", gloss: "商業ベンダー、データ販売業者"}
+    - {term: "consumer file", gloss: "消費者ファイル（消費者の属性データベース）"}
+    - {term: "missing data", gloss: "欠損データ"}
+- id: 31
+  status: draft
+  ja: |
+    調査と行政データの間のレコード・リンケージについての詳細は、Sakshaug and Kreuter (2012) と Schnell (2013) を参照のこと。レコード・リンケージ一般についての詳細は、Dunn (1946) と Fellegi and Sunter (1969)（歴史的文献）および Larsen and Winkler (2014)（現代的文献）を参照のこと。同様のアプローチは計算機科学でも、データ重複排除、インスタンス識別、名前照合、重複検出、重複レコード検出などの名前で開発されてきた（Elmagarmid, Ipeirotis, and Verykios 2007）。個人を特定できる情報の送信を必要としない、プライバシー保護型のレコード・リンケージのアプローチもある（Schnell 2013）。Facebookの研究者たちは、自社の記録を投票行動と確率的に連結する手続きを開発した（Jones et al. 2013）。この連結は、第4章で紹介する実験（Bond et al. 2012）を評価するために行われた。レコード・リンケージへの同意を得ることについての詳細は、Sakshaug et al. (2012) を参照のこと。
+  point: |
+    レコード・リンケージの歴史的・現代的文献、計算機科学での類似手法（重複検出など）、プライバシー保護型の手法、同意の取得に関する文献案内である。
+  vocab:
+    - {term: "data deduplication", gloss: "データ重複排除"}
+    - {term: "privacy-preserving", gloss: "プライバシー保護型の"}
+    - {term: "personally identifying information", gloss: "個人を特定できる情報"}
+    - {term: "probabilistically", gloss: "確率的に"}
+- id: 32
+  status: draft
+  ja: |
+    大規模な社会調査を政府の行政記録と連結したもう一つの例は、健康と退職に関する調査（Health and Retirement Survey）と社会保障局によるものである。同意の手続きに関する情報を含め、その研究についての詳細は Olson (1996, 1999) を参照のこと。
+  point: |
+    大規模社会調査と社会保障の行政記録を連結した例（Health and Retirement Survey）の紹介である。
+  vocab:
+    - {term: "Social Security Administration", gloss: "（米国）社会保障局"}
+- id: 33
+  status: draft
+  ja: |
+    多くの行政記録のソースを組み合わせてマスター・データファイルを作るプロセス――Catalistが用いるプロセス――は、いくつかの国の政府統計局では一般的である。スウェーデン統計局の2人の研究者が、このテーマについて詳しい本を書いている（Wallgren and Wallgren 2007）。アメリカの一つの郡（ミネソタ州オルムステッド郡。メイヨー・クリニックの所在地）におけるこのアプローチの例については、Sauver et al. (2011) を参照のこと。行政記録に現れうる誤差についての詳細は、Groen (2012) を参照のこと。
+  point: |
+    行政記録を統合してマスター・データファイルを作る方法は、各国の統計局でも一般的である。
+  vocab:
+    - {term: "statistical office", gloss: "統計局"}
+    - {term: "administrative records", gloss: "行政記録"}
+- id: 34
+  status: draft
+  ja: |
+    研究者がサーベイ調査でビッグデータソースを利用するもう一つの方法は、特定の特性をもつ人々のための抽出枠として使うことである。残念ながら、このアプローチはプライバシーに関する疑問を生じさせうる（Beskow, Sandler, and Weinberger 2006）。
+  point: |
+    ビッグデータを特定の特性をもつ人々の抽出枠として使う方法もあるが、プライバシーの問題を生じうる。
+  vocab:
+    - {term: "sampling frame", gloss: "抽出枠"}
+- id: 35
+  status: draft
+  ja: |
+    アンプリファイド・アスキングに関しては、このアプローチは私の説明から受ける印象ほど新しいものではない。それは統計学の3つの大きな領域、すなわちモデルに基づく事後層化（Little 1993）、補完（Rubin 2004）、小地域推定（Rao and Molina 2015）と深いつながりがある。また、医学研究における代替変数の利用とも関連している（Pepe 1992）。
+  point: |
+    アンプリファイド・アスキングは、モデルに基づく事後層化・補完・小地域推定、医学研究の代替変数と深く関連する。
+    「代替変数（surrogate variable）」は、測定が難しい本来の変数の代わりに用いる、測定しやすい関連変数である。
+  vocab:
+    - {term: "surrogate variables", gloss: "代替変数、サロゲート変数"}
+- id: 36
+  status: draft
+  ja: |
+    Blumenstock, Cadamuro, and On (2015) におけるコストと時間の推定値は、主に変動費――調査を1件追加するコスト――を指しており、通話データのクリーニングや処理のコストなどの固定費は含まれていない。一般に、アンプリファイド・アスキングは、デジタル実験（第4章を参照）と同様に、固定費が高く変動費が低いものになるだろう。発展途上国における携帯電話を用いた調査についての詳細は、Dabalen et al. (2016) を参照のこと。
+  point: |
+    Blumenstockらのコスト比較は変動費についてのものであり、データ処理などの固定費は含まない。アンプリファイド・アスキングは固定費が高く変動費が低い。
+    「固定費」は規模にかかわらずかかる費用、「変動費」は1件増えるごとにかかる費用である。
+  vocab:
+    - {term: "fixed costs", gloss: "固定費"}
+    - {term: "variable cost", gloss: "変動費"}
+- id: 37
+  status: draft
+  ja: |
+    アンプリファイド・アスキングをより良く行う方法についてのアイデアとしては、多重代入法（Rubin 2004）についてさらに学ぶことを勧める。また、アンプリファイド・アスキングを行う研究者が、個人レベルの特性よりも集計された数に関心がある場合には、King and Lu (2008) や Hopkins and King (2010) のアプローチが役立つかもしれない。最後に、Blumenstock, Cadamuro, and On (2015) の機械学習のアプローチについての詳細は、James et al. (2013)（より入門的）または Hastie, Tibshirani, and Friedman (2009)（より発展的）を参照のこと。
+  point: |
+    アンプリファイド・アスキングの改善には多重代入法が参考になる。集計値に関心がある場合の手法と、機械学習の入門・発展的教科書の案内である。
+    「多重代入法」は欠損値を複数回補完し、補完の不確実性を推定に反映させる方法である。
+  vocab:
+    - {term: "multiple imputation", gloss: "多重代入法"}
+    - {term: "aggregate counts", gloss: "集計された数"}
+- id: 38
+  status: draft
+  ja: |
+    アンプリファイド・アスキングに関する倫理的問題の一つは、Kosinski, Stillwell, and Graepel (2013) に述べられているように、人々が調査では明かすことを選ばないかもしれないセンシティブな特性を推論するのに使われうることである。
+  point: |
+    アンプリファイド・アスキングは、本人が明かしたくないセンシティブな特性の推論に使われうるという倫理的問題をもつ。
+  vocab:
+    - {term: "sensitive traits", gloss: "センシティブな特性"}
+    - {term: "reveal", gloss: "明かす"}
