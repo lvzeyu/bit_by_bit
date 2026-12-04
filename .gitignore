@@ -49,3 +49,6 @@ lectures/**/*_files/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# 学生名单(个人信息,不提交)
+random_group/name.txt
