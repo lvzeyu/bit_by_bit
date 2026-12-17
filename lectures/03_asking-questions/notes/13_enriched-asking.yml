@@ -18,6 +18,192 @@ paragraphs:
     サーベイデータとビッグデータソースを組み合わせる方法の一つが、私が「エンリッチド・アスキング」と呼ぶプロセスである。エンリッチド・アスキングでは、ビッグデータソースがいくつかの重要な測定値を含む一方で他の測定値を欠いているため、研究者は欠けている測定値を調査で収集し、2つのデータソースを連結する。エンリッチド・アスキングの一例が、3.2節で説明した、Facebook上での交流が友人関係の強さを高めるかどうかに関するBurkeとKraut (2014) の研究である。この事例では、BurkeとKrautはサーベイデータをFacebookのログデータと組み合わせた。
   point: |
     ビッグデータに欠けている測定値を調査で集めて連結する。3.2節のBurke and Kraut (2014)（調査＋Facebookログ）がその例である。
+  background: |
+    **Burke & Kraut（2014）――Facebookで人間関係は深まるのか**
+
+    Burke, M., & Kraut, R. E. (2014). “Growing Closer on Facebook: Changes in Tie Strength Through Social Network Site Use.” *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems*, 4187–4196.
+
+    本研究は、Facebook上での交流が、相手に対して感じる親密さの変化とどのように関連するかを検討したものである。Facebookの行動ログと、同じ回答者を複数の時点で追跡した質問紙調査を組み合わせ、交流の仕方によって親密さとの関連が異なることを示した。
+
+
+    **1．研究の問いと目的**
+
+    SNSを使えば、直接会ったり電話したりしなくても、友人や家族の近況を知り、交流を続けることができる。しかし、SNS上の交流は、すでに親しい人間関係を反映しているだけなのだろうか。それとも、その後の関係の深まりにも関わっているのだろうか。
+
+    本研究では、主に次の点を検討した。
+
+    - Facebook上の交流は、その後の親密さの変化と関連するか。
+    - メッセージ、コメント、「いいね」、投稿の閲覧では、親密さとの関連が異なるか。
+    - 対面・電話・メールなどでの交流を考慮しても、Facebook上の交流との関連は見られるか。
+    - 家族かどうか、他の手段で頻繁に交流しているかどうかによって、関連の強さは異なるか。
+
+
+    **2．使用したデータ**
+
+    2011年6月・7月・8月の3回にわたり、Facebook利用者を対象としたパネル調査を実施し、回答をFacebookの行動ログと結びつけた。
+
+    | 項目 | 規模 |
+    | --- | --- |
+    | 調査参加者 | 11,701人 |
+    | 連続する2回以上の調査に回答した分析対象者 | 3,649人 |
+    | 回答者が関係を評価したFacebook上の友人 | 26,134人 |
+    | 調査回数 | 3回 |
+
+    各回答者には、まず親しい相手を最大6人選んでもらい、そこに無作為に選んだ相手を加えて、計8人との関係を尋ねた。親しい相手だけでなく、比較的つながりの弱い相手も調査に含めるためである。
+
+    分析では、ある調査時点から次の調査時点までのFacebook上の行動を、その間の親密さの変化と対応づけた。
+
+    ````{=html}
+    <figure class="bk-survey-timeline" aria-labelledby="bk-survey-timeline-caption" style="margin:1.3rem 0;">
+      <style>
+        .bk-survey-timeline .bk-timeline-scroll { overflow-x: auto; }
+        .bk-survey-timeline .bk-timeline-chart {
+          position: relative; width: 100%; min-width: 420px; aspect-ratio: 2.85;
+          border-top: 1px solid #d9dde1; background: #fcfcfd; color: #111;
+          font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+        }
+        .bk-survey-timeline .bk-log-band {
+          position: absolute; top: 49%; left: 2.5%; width: 95%; height: 22%;
+          background: #deeeee; border-radius: 14px;
+        }
+        .bk-survey-timeline .bk-survey-box {
+          position: absolute; top: 15%; width: 22%; height: 28%;
+          transform: translateX(-50%); display: flex; align-items: center; justify-content: center;
+          border: 2px solid #697c93; border-radius: 14px; background: #e9ecef;
+          font-size: clamp(15px, 2.5vw, 24px); white-space: nowrap;
+        }
+        .bk-survey-timeline .bk-survey-link {
+          position: absolute; top: 43%; height: 17%; border-left: 2px dashed #8b8d8e;
+          transform: translateX(-50%);
+        }
+        .bk-survey-timeline .bk-survey-dot {
+          position: absolute; top: 60%; width: 14px; height: 14px;
+          transform: translate(-50%, -50%); border-radius: 50%; background: #099c91;
+        }
+        .bk-survey-timeline .bk-log-label {
+          position: absolute; top: 60%; transform: translate(-50%, -50%);
+          color: #009b90; font-size: clamp(14px, 2.4vw, 23px); white-space: nowrap;
+        }
+        .bk-survey-timeline .bk-survey-date {
+          position: absolute; top: 82%; transform: translateX(-50%);
+          font-size: clamp(14px, 2.4vw, 23px); white-space: nowrap;
+        }
+      </style>
+      <div class="bk-timeline-scroll" tabindex="0" role="group" aria-label="調査時点の時間軸。狭い画面では横にスクロールできます。">
+        <div class="bk-timeline-chart" role="img" aria-label="2011年6月に第1回、7月に第2回、8月に第3回の調査を実施。各調査の間の行動ログを、親密さの変化と対応づける。">
+          <div class="bk-log-band" aria-hidden="true"></div>
+          <div class="bk-survey-box" style="left:15%;" aria-hidden="true">第1回調査</div>
+          <div class="bk-survey-box" style="left:50%;" aria-hidden="true">第2回調査</div>
+          <div class="bk-survey-box" style="left:85%;" aria-hidden="true">第3回調査</div>
+          <div class="bk-survey-link" style="left:15%;" aria-hidden="true"></div>
+          <div class="bk-survey-link" style="left:50%;" aria-hidden="true"></div>
+          <div class="bk-survey-link" style="left:85%;" aria-hidden="true"></div>
+          <div class="bk-survey-dot" style="left:15%;" aria-hidden="true"></div>
+          <div class="bk-survey-dot" style="left:50%;" aria-hidden="true"></div>
+          <div class="bk-survey-dot" style="left:85%;" aria-hidden="true"></div>
+          <div class="bk-log-label" style="left:32.5%;" aria-hidden="true">行動ログ</div>
+          <div class="bk-log-label" style="left:67.5%;" aria-hidden="true">行動ログ</div>
+          <div class="bk-survey-date" style="left:15%;" aria-hidden="true">2011年6月</div>
+          <div class="bk-survey-date" style="left:50%;" aria-hidden="true">2011年7月</div>
+          <div class="bk-survey-date" style="left:85%;" aria-hidden="true">2011年8月</div>
+        </div>
+      </div>
+      <figcaption id="bk-survey-timeline-caption" style="margin-top:0.6rem;font-size:0.9em;">3回の調査と行動ログの対応。各時点で尋ねた親密さを、その間の交流と結びつけて分析する。</figcaption>
+    </figure>
+    ````
+
+    **3．行動ログで何を測ったのか**
+
+    Facebookのサーバーログを使い、利用行動を次のように区別した。
+
+    | 行動の種類 | 具体例 |
+    | --- | --- |
+    | 文章を伴う個別の交流（composed communication） | 特定の相手へのメッセージ、コメント、ウォール投稿 |
+    | ワンクリックでの交流（one-click communication） | 「いいね」、poke |
+    | 相手の情報の閲覧（passive consumption） | 相手の投稿、写真、プロフィールの閲覧 |
+    | 不特定多数への発信（broadcasting） | 自分の近況や写真の投稿 |
+
+    特に重要なのは、**相手が情報を発信することと、自分がその情報を実際に閲覧することを区別した点**である。相手が多くの近況を投稿していても、自分がそれを読んでいるとは限らない。
+
+    質問紙調査でもSNSの利用頻度は尋ねられるが、過去1か月に誰と何回メッセージを交わしたか、誰の写真を何回見たかまで、正確に思い出すのは難しい。ログを使えば、こうした行動を回答者の記憶に頼らず測定できる。
+
+    ただし、本研究で分析したのは、匿名化された行動の回数データである。メッセージに何が書かれていたかという、文章の内容そのものは分析していない。
+
+    **4．質問紙調査で何を補ったのか**
+
+    行動ログには、利用者が「何をしたか」は記録されている。しかし、**その相手をどれほど親しく感じているか**は直接記録されていない。
+
+    例えば、ある友人の投稿を頻繁に見ていても、その理由が親しさなのか、単なる関心なのかは、閲覧回数だけでは分からない。そこで、質問紙調査では次の情報を収集した。
+
+    | 測定項目 | 測定方法 |
+    | --- | --- |
+    | 相手への親密さ | 7段階で評価 |
+    | 対面での交流頻度 | 5段階で回答 |
+    | 電話での交流頻度 | 5段階で回答 |
+    | Facebook以外のオンライン・メールでの交流頻度 | 5段階で回答 |
+    | 相手との関係 | 家族、友人、同僚、恋人などを選択 |
+    | Facebookがその関係に与えた影響 | 自由記述 |
+
+    中心となるのは、「つながりの強さ（tie strength）」を表す、相手への親密さの評価である。質問の意味を日本語で示すと、次のようになる。
+
+    > あなたは、［相手の名前］さんをどのくらい親しく感じていますか。
+    >
+    > 1：まったく親しく感じない ～ 7：非常に親しく感じる
+
+    同じ相手について繰り返し尋ねることで、親密さの変化を把握した。また、対面・電話・メールなどでの交流も尋ね、Facebook以外での付き合い方を分析に組み込んだ。
+
+    **5．二つのデータをどう結びつけたのか**
+
+    データの連結単位は、利用者個人だけでなく、**回答者と特定の相手との二者関係（dyad）**である。
+
+    質問紙調査の回答者を *ego*、回答者が評価する相手を *alter* と呼ぶ。この二者の組合せと調査時点を対応づけ、親密さの回答に、その相手との行動ログを結びつけた。
+
+    | データ源 | 得られる情報 |
+    | --- | --- |
+    | 質問紙調査 | 相手への親密さ、関係の種類、対面・電話などでの交流 |
+    | Facebookの行動ログ | 相手とのメッセージやコメントの回数、閲覧行動など |
+    | 連結後のデータ | 同じ二者関係について、行動と親密さを時点ごとに追跡できる |
+
+    ````{=html}
+    <figure aria-labelledby="burke-kraut-design-caption" style="margin:1.2rem 0;padding:1rem;border:1px solid #aebdcb;border-radius:0.6rem;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:0.8rem;">
+        <div style="padding:0.9rem;background:#edf4fb;color:#17324d;border:1px solid #8baaca;border-radius:0.4rem;">
+          <strong>サーベイ：主観的な関係</strong><br>
+          6月・7月・8月の親密さ（7件法）<br>
+          他の手段での交流頻度・関係の種類<br>
+          <small>ログだけでは分からない気持ちと文脈</small>
+        </div>
+        <div style="padding:0.9rem;background:#edf7f0;color:#193f2a;border:1px solid #8db59a;border-radius:0.4rem;">
+          <strong>Facebookログ：記録された行動</strong><br>
+          特定の相手との文章・ワンクリック交流<br>
+          相手の投稿の閲覧／自分や相手の発信<br>
+          <small>行動の種類・方向・回数を区別</small>
+        </div>
+      </div>
+      <div style="padding:0.7rem;text-align:center;">↓ 同じ回答者・相手の組合せと観察期間に対応づける ↓</div>
+      <div style="padding:0.9rem;border:2px solid #687d91;border-radius:0.4rem;text-align:center;">
+        <strong>前月の親密さ ＋ その後1か月の交流 → 当月の親密さを説明</strong><br>
+        対面・電話・メール等の交流や属性も統制する多水準モデル<br>
+        <small>矢印は分析上の時間順序を示す。因果関係の確定を意味しない。</small>
+      </div>
+      <figcaption id="burke-kraut-design-caption" style="margin-top:0.7rem;">研究設計の概要（論文のMethods・表1・表2をもとに作成）。行動ログに「その相手をどう感じているか」という測定を加えることが、enriched askingの核心である。</figcaption>
+    </figure>
+    ````
+
+    連結後のデータは、概念的には次のような構造になる。
+
+    | 回答者 | 相手 | 調査時点 | 親密さ | 過去1か月のメッセージ数 | 過去1か月の閲覧数 | 対面交流頻度 |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | A | B | 6月 | 4 | 3 | 12 | 月に数回 |
+    | A | B | 7月 | 5 | 15 | 35 | 月に数回 |
+    | A | B | 8月 | 6 | 22 | 48 | 月に数回 |
+    | A | C | 6月 | 5 | 2 | 10 | 週に数回 |
+    | A | C | 7月 | 5 | 3 | 15 | 週に数回 |
+
+    ※構造を説明するための架空のデータであり、実際の分析データではない。
+
+
+
 - id: 3
   status: draft
   ja: |
@@ -83,6 +269,146 @@ paragraphs:
   point: |
     結論：(1) 投票の過大報告は蔓延している、(2) 過大報告は高所得・高学歴・党派的な人に多く系統的である、(3) そのため投票者と非投票者の実際の差は調査で見えるより小さい。既存の投票理論は「投票したと報告すること」を予測していたにすぎない可能性がある。
     「過大報告」は実際より望ましい行動をしたと報告することである。
+  background: |
+    **Ansolabehere & Hersh（2012）の結果を図で確認する**
+
+    **1．調査の投票率は、実際より22.7ポイント高い**
+
+    2008年米国大統領選挙について、三つの投票率を比べると、段階的に数字が下がっていく。
+
+    ````{=html}
+    <figure aria-labelledby="ah-turnout-caption" style="margin:1.2rem 0;padding:1rem 1.2rem;border:1px solid #d9dde1;border-radius:0.8rem;background:#fcfcfd;color:#111;">
+      <div style="font-weight:700;margin-bottom:0.8rem;">2008年米国大統領選挙の投票率</div>
+      <div style="margin-bottom:0.9rem;">
+        <div style="display:flex;justify-content:space-between;"><span>質問紙調査による投票率</span><strong>84.3%</strong></div>
+        <div style="height:1.6rem;width:84.3%;background:#cc7d48;border-radius:0.4rem;"></div>
+      </div>
+      <div style="margin-bottom:0.9rem;">
+        <div style="display:flex;justify-content:space-between;"><span>投票記録による調査対象者の投票率</span><strong>68.5%</strong></div>
+        <div style="height:1.6rem;width:68.5%;background:#5576a5;border-radius:0.4rem;"></div>
+      </div>
+      <div style="margin-bottom:0.6rem;">
+        <div style="display:flex;justify-content:space-between;"><span>投票資格を持つ人口全体の投票率</span><strong>61.6%</strong></div>
+        <div style="height:1.6rem;width:61.6%;background:#5f9b84;border-radius:0.4rem;"></div>
+      </div>
+      <figcaption id="ah-turnout-caption" style="color:#5a6068;font-size:0.9em;">出典：原論文 Table 1（p.446）、分析対象者26,181人。</figcaption>
+    </figure>
+    ````
+
+    過大推定の22.7ポイントは、二つの要因に分けられる。
+
+    | バイアス | 内容 | 投票率の差 |
+    | --- | --- | --- |
+    | Sample Selection Bias（サンプル選択バイアス） | 実際に投票した人ほど調査対象者に含まれやすい（68.5% − 61.6%） | 6.9ポイント |
+    | Misreporting Bias（誤報告バイアス） | 投票していない人が投票したと回答する（84.3% − 68.5%） | 15.8ポイント |
+    | 合計 | 投票率の過大推定 | 22.7ポイント |
+
+    過大推定の約7割（15.8 / 22.7）は誤報告によるものであり、調査の「回答の質」が問題になる。
+
+    **2．実際の投票行動と自己報告の比較**
+
+    投票記録で投票の有無を確認できるため、各人の自己報告が正しいかどうかを個人単位で確かめられる。
+
+    ````{=html}
+    <figure aria-labelledby="ah-selfreport-caption" style="margin:1.2rem 0;padding:1rem 1.2rem;border:1px solid #d9dde1;border-radius:0.8rem;background:#fcfcfd;color:#111;">
+      <div style="font-weight:700;margin-bottom:0.8rem;">実際の投票行動と自己報告の比較</div>
+      <div style="font-weight:700;">実際に投票した人</div>
+      <div style="display:flex;height:2.2rem;border-radius:0.4rem;overflow:hidden;color:#fff;font-weight:600;">
+        <div style="width:99.1%;background:#5576a5;display:flex;align-items:center;justify-content:center;">99.1%</div>
+        <div style="width:0.9%;background:#cc7d48;"></div>
+      </div>
+      <div style="color:#5a6068;font-size:0.9em;margin:0.2rem 0 0.9rem;">99.1%が投票したと回答、0.9%が投票していないと回答</div>
+      <div style="font-weight:700;">実際に投票していない人</div>
+      <div style="display:flex;height:2.2rem;border-radius:0.4rem;overflow:hidden;color:#fff;font-weight:600;">
+        <div style="width:52%;background:#5576a5;display:flex;align-items:center;justify-content:center;">52.0%</div>
+        <div style="width:48%;background:#cc7d48;display:flex;align-items:center;justify-content:center;">48.0%</div>
+      </div>
+      <figcaption id="ah-selfreport-caption" style="margin-top:0.7rem;text-align:center;font-size:0.95em;">
+        <span style="color:#5576a5;">●</span> 投票したと回答　<span style="color:#cc7d48;">●</span> 投票していないと回答
+      </figcaption>
+    </figure>
+    ````
+
+    実際に投票した人はほぼ全員が正直に「投票した」と答えている。一方、投票していない人の約半数が「投票した」と答えている。つまり、誤差は「投票した」側にだけ偏っており、ランダムな誤りではない。
+
+    **3．誤報告は特定の社会集団に集中している**
+
+    投票記録上で投票していない人々に限定し、どのような個人属性が投票行動の過大報告と関連しているのかを回帰分析によって検討した。
+
+    その結果、以下のような特徴を持つ人ほど、投票していないにもかかわらず、投票したと回答する傾向が確認された。
+
+    - 学歴が高い人
+    - 所得が高い人
+    - 政治的関心が高い人
+    - 政党帰属意識が強い人
+    - 教会などの地域社会活動に積極的に参加している人
+
+    これらは、一般に「投票する人」の特徴とされる属性とほぼ重なる。そのため、自己報告に基づいて投票者と非投票者を比べると、両者の属性の差が実際より大きく見える。
+
+    ````{=html}
+    <figure aria-labelledby="ah-gap-caption" style="margin:1.2rem 0;padding:1rem 1.2rem;border:1px solid #d9dde1;border-radius:0.8rem;background:#fcfcfd;color:#111;">
+      <div style="font-weight:700;">投票者と非投票者の属性の差</div>
+      <div style="color:#5a6068;font-size:0.9em;margin:0.2rem 0 0.4rem;">
+        <span style="color:#cc7d48;">●</span> 自己報告に基づく差　<span style="color:#5576a5;">●</span> 投票記録に基づく差
+      </div>
+      <div style="overflow-x:auto;">
+        <svg viewBox="0 0 760 410" role="img" aria-label="投票者と非投票者の属性の差。すべての属性で、女性を除き、自己報告に基づく差が投票記録に基づく差より大きい。" style="width:100%;min-width:520px;height:auto;font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;">
+          <g stroke="#d9dde1" stroke-dasharray="4 4">
+            <line x1="277.7" y1="35" x2="277.7" y2="345"/>
+            <line x1="428.5" y1="35" x2="428.5" y2="345"/>
+            <line x1="503.8" y1="35" x2="503.8" y2="345"/>
+            <line x1="579.2" y1="35" x2="579.2" y2="345"/>
+            <line x1="654.6" y1="35" x2="654.6" y2="345"/>
+            <line x1="730" y1="35" x2="730" y2="345"/>
+          </g>
+          <line x1="353.1" y1="35" x2="353.1" y2="345" stroke="#777" stroke-width="2"/>
+          <g stroke="#bbb" stroke-width="5" stroke-linecap="round">
+            <line x1="428.5" y1="55" x2="518.9" y2="55"/>
+            <line x1="405.8" y1="107" x2="458.6" y2="107"/>
+            <line x1="443.5" y1="159" x2="481.2" y2="159"/>
+            <line x1="496.3" y1="211" x2="669.7" y2="211"/>
+            <line x1="473.7" y1="263" x2="556.6" y2="263"/>
+            <line x1="270.2" y1="315" x2="398.3" y2="315"/>
+          </g>
+          <g fill="#5576a5">
+            <circle cx="428.5" cy="55" r="10"/>
+            <circle cx="405.8" cy="107" r="10"/>
+            <circle cx="443.5" cy="159" r="10"/>
+            <circle cx="496.3" cy="211" r="10"/>
+            <circle cx="473.7" cy="263" r="10"/>
+            <circle cx="398.3" cy="315" r="10"/>
+          </g>
+          <g fill="#cc7d48">
+            <circle cx="518.9" cy="55" r="10"/>
+            <circle cx="458.6" cy="107" r="10"/>
+            <circle cx="481.2" cy="159" r="10"/>
+            <circle cx="669.7" cy="211" r="10"/>
+            <circle cx="556.6" cy="263" r="10"/>
+            <circle cx="270.2" cy="315" r="10"/>
+          </g>
+          <g fill="#111" font-size="18" text-anchor="end">
+            <text x="225" y="61">大卒</text>
+            <text x="225" y="113">高所得</text>
+            <text x="225" y="165">55歳以上</text>
+            <text x="225" y="217">政治的関心が高い</text>
+            <text x="225" y="269">政党帰属意識が強い</text>
+            <text x="225" y="321">女性</text>
+          </g>
+          <g fill="#111" font-size="16" text-anchor="middle">
+            <text x="277.7" y="370">-10</text>
+            <text x="353.1" y="370">0</text>
+            <text x="428.5" y="370">10</text>
+            <text x="503.8" y="370">20</text>
+            <text x="579.2" y="370">30</text>
+            <text x="654.6" y="370">40</text>
+            <text x="730" y="370">50</text>
+            <text x="490" y="398" font-size="17">差（パーセントポイント）</text>
+          </g>
+        </svg>
+      </div>
+    </figure>
+    ````
+
   vocab:
     - {term: "over-reporting", gloss: "過大報告"}
     - {term: "rampant", gloss: "蔓延した"}
