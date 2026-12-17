@@ -253,7 +253,9 @@ def render_note_blocks(note: dict) -> str:
     if has(note, "syntax"):
         body.append(f"**構文**:{str(note['syntax']).strip()}")
     if has(note, "background"):
-        body.append(f"**背景**:{str(note['background']).strip()}")
+        bg = str(note['background']).strip()
+        # 背景がコードフェンス(raw HTML 等)で始まる場合は、行頭に置くため空行で区切る
+        body.append("**背景**:" + ("\n\n" if bg.startswith("`") else "") + bg)
     if body:
         out.append(
             '::: {.callout-note .bb-note collapse="true" lang="ja" title="理解のポイント"}\n'
