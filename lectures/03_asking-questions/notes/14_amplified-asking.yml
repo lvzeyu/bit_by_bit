@@ -178,6 +178,122 @@ paragraphs:
     図3.16：Blumenstock, Cadamuro, and On (2015) の研究の概略図。電話会社の通話記録は、1人につき1行、1つの特徴量（すなわち変数）につき1列の行列に変換された。次に、研究者たちはこの人×特徴量の行列から調査回答を予測する教師あり学習モデルを構築した。そして、その教師あり学習モデルを用いて、150万人の顧客全員の調査回答を補完した。また、研究者たちは通話の位置に基づいて150万人の顧客全員のおおよその居住地を推定した。これら2つの推定値――推定された富と推定された居住地――を組み合わせると、その結果は、ゴールド・スタンダードの伝統的調査である人口保健調査からの推定値と似ていた（図3.17）。
   point: |
     通話記録→人×特徴量の行列→教師あり学習で回答を予測→全顧客の回答を補完→居住地推定と組み合わせて地域別の富を推定、という流れである。
+  background: |
+    ````{=html}
+    <figure class="bk-amp" aria-labelledby="bk-amp-cap" style="margin:1.2rem 0;padding:1rem 1.2rem;border:1px solid #d9dde1;border-radius:0.8rem;background:#fcfcfd;color:#111;">
+      <style>
+        .bk-amp .bk-amp-stage { overflow-x:auto; }
+        .bk-amp svg { width:100%; min-width:560px; height:auto; font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; }
+        .bk-amp .bk-l { transition:opacity .5s ease; }
+        .bk-amp .bk-ctl { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin:.6rem 0; }
+        .bk-amp button { padding:.35rem .8rem; border:1px solid #697c93; border-radius:.4rem; background:#fff; color:#111; cursor:pointer; font:inherit; }
+        .bk-amp button:disabled { opacity:.4; cursor:default; }
+        .bk-amp .bk-dots { display:flex; gap:.35rem; margin:0 .4rem; }
+        .bk-amp .bk-dots button { width:1.6rem; height:1.6rem; padding:0; border-radius:50%; font-size:.8em; }
+        .bk-amp .bk-dots button[aria-current="true"] { background:#5576a5; border-color:#5576a5; color:#fff; }
+        .bk-amp .bk-cap-t { font-weight:700; margin-top:.2rem; }
+        .bk-amp .bk-cap-d { min-height:3.6em; margin:.2rem 0 0; }
+        @media (prefers-reduced-motion: reduce) { .bk-amp .bk-l { transition:none; } }
+      </style>
+      <div class="bk-amp-stage"><svg viewBox="0 0 720 330" role="img" aria-label="通話記録から人×特徴量の行列を作り、少数の調査回答で予測モデルを学習し、全員の富を補完し、居住地と組み合わせて地図にする流れ"></svg></div>
+      <div class="bk-ctl">
+        <button type="button" data-act="prev">◀ 前へ</button>
+        <span class="bk-dots"></span>
+        <button type="button" data-act="next">次へ ▶</button>
+        <button type="button" data-act="play">▶ 自動再生</button>
+      </div>
+      <div id="bk-amp-cap" aria-live="polite">
+        <div class="bk-cap-t"></div>
+        <p class="bk-cap-d"></p>
+      </div>
+      <noscript><p>この図はJavaScriptが有効な環境で表示される。</p></noscript>
+      <script>
+      (function () {
+        var STEPS = [
+          ["① 2種類のデータを用意する", "ビッグデータ：約150万人分の通話記録（広いが薄い）。調査：ごく少数の人だけの回答（狭いが厚い）。調査に答えた人は通話記録ももっており、2つのデータをつなぐ橋渡しになる。"],
+          ["② 通話記録を「人×特徴量」の表にする", "特徴量エンジニアリング。通話回数・通話時間・通話相手の数・移動範囲などの変数を作り、顧客1人を1行にまとめる。"],
+          ["③ 調査に答えた人で予測モデルを学習する", "教師あり学習。特徴量を入力、調査で測った富（高／低）を正解として、両方をもつ少数の人でモデルを訓練する。通話数が多い人は仕事や人付き合いが活発で収入も高い傾向がある、といった関係（相関）を学ぶ。"],
+          ["④ 全員の富を予測して補完する", "調査に答えていない人も特徴量はある。学習したモデルで富を予測し、空欄を埋める（補完・imputation）。予測値は、調査で得た実測値と同じ色の薄い版（破線）で示す。150万人分の推定値ができる。"],
+          ["⑤ 通話の位置から居住地を推定する", "各通話には最寄りの基地局の位置が記録されている。そこから、各人のおおよその居住地を推定する。"],
+          ["⑥ 富と居住地を組み合わせて地図にする", "居住地ごとに推定した富を集計すると、最小の行政単位（2,148のセル）まで細かい富の分布が得られる。この結果は、ゴールド・スタンダードの人口保健調査（DHS）の推定とよく似ていた。"]
+        ];
+        var N = STEPS.length;
+        function L(a, b, inner) { return '<g class="bk-l" data-from="' + a + '" data-to="' + b + '">' + inner + '</g>'; }
+        function T(x, y, s, t, o) { o = o || {}; return '<text x="' + x + '" y="' + y + '" font-size="' + s + '" text-anchor="' + (o.a || 'start') + '" fill="' + (o.f || '#111') + '"' + (o.b ? ' font-weight="700"' : '') + '>' + t + '</text>'; }
+        function R(x, y, w, h, f, o) { o = o || {}; return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + (o.r || 4) + '" fill="' + f + '"' + (o.s ? ' stroke="' + o.s + '" stroke-width="' + (o.sw || 1.5) + '"' : '') + (o.d ? ' stroke-dasharray="5 4"' : '') + (o.op ? ' opacity="' + o.op + '"' : '') + '/>'; }
+        function build() {
+          var h = '<defs><marker id="bkAmpArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#555"/></marker></defs>';
+          var ans = ["高", "低", "高"], pred = ["低", "高", "低", "低", "高"], loc = ["郡A", "郡B", "郡A", "郡C", "郡B", "郡A", "郡C", "郡B"];
+          var feat = ["通話数", "時間", "相手数", "移動"];
+          var HC = { '高': ['#1b9e77', '#d6f0e8'], '低': ['#7570b3', '#e6e4f2'] };
+          var raw = '', mat = '', lab = '', ac = '', un = '', pr = '', lc = '';
+          for (var r = 0; r < 8; r++) {
+            var y = 70 + r * 28, sv = r < 3;
+            lab += '<circle cx="24" cy="' + (y + 13) + '" r="6" fill="' + (sv ? '#1f3a5f' : '#c3c8ce') + '"/>' + T(36, y + 18, 13, '顧客' + (r + 1));
+            raw += R(110, y, 180, 26, '#e8edf3') + T(118, y + 17, 11, '通話・SMSの生記録', { f: '#667' });
+            for (var c = 0; c < 4; c++) mat += R(110 + c * 46, y, 42, 26, '#5576a5', { op: (((r * 7 + c * 13) % 5) + 2) / 7 });
+            if (sv) ac += R(304, y, 64, 26, HC[ans[r]][0]) + T(336, y + 18, 13, ans[r], { a: 'middle', f: '#fff', b: 1 });
+            else {
+              un += R(304, y, 64, 26, '#eef0f2', { s: '#aab', d: 1, sw: 1 }) + T(336, y + 18, 13, '？', { a: 'middle', f: '#888' });
+              pr += R(304, y, 64, 26, HC[pred[r - 3]][1], { s: HC[pred[r - 3]][0], d: 1, sw: 2 }) + T(336, y + 18, 11, '予測：' + pred[r - 3], { a: 'middle', f: HC[pred[r - 3]][0], b: 1 });
+            }
+            lc += R(378, y, 64, 26, '#e3f1ee', { s: '#5f9b84', sw: 1 }) + T(410, y + 18, 12, loc[r], { a: 'middle', f: '#245' });
+          }
+          h += L(1, 9, lab + T(4, 40, 12, '顧客', { b: 1 }) + T(24, 312, 12, '⋮ 全部で約150万人', { f: '#666' }) + R(200, 301, 12, 12, HC['高'][0], { r: 2 }) + T(217, 312, 12, '高') + R(244, 301, 12, 12, HC['低'][0], { r: 2 }) + T(261, 312, 12, '低') + T(336, 40, 12, '調査回答', { a: 'middle', b: 1 }) + T(336, 56, 11, '（富）', { a: 'middle', f: '#555' }));
+          h += L(1, 1, T(110, 40, 12, '通話記録', { b: 1 }) + raw);
+          h += L(2, 9, T(110, 40, 12, '特徴量', { b: 1 }) + feat.map(function (n, i) { return T(131 + i * 46, 56, 10, n, { a: 'middle', f: '#555' }); }).join('') + mat);
+          h += L(1, 9, ac) + L(1, 3, un) + L(4, 9, pr);
+          h += L(4, 9, R(300, 301, 12, 12, '#fff', { s: '#555', d: 1, sw: 1.5, r: 2 }) + T(317, 312, 12, '＝予測（薄い色・破線）', { f: '#555' }));
+          h += L(3, 3, R(106, 66, 270, 84, 'none', { s: '#1f3a5f', d: 1, r: 8, sw: 2 }));
+          h += L(4, 4, R(106, 152, 270, 142, 'none', { s: '#cc7d48', d: 1, r: 8, sw: 2 }));
+          h += L(5, 9, T(410, 40, 12, '居住地', { a: 'middle', b: 1 }) + T(410, 56, 11, '（推定）', { a: 'middle', f: '#555' }) + lc);
+          h += L(3, 9, R(480, 50, 220, 70, '#fff', { s: '#697c93', r: 10, sw: 2 }) + T(590, 78, 14, '予測モデル', { a: 'middle', b: 1 }) + T(590, 99, 11, '特徴量 → 富（教師あり学習）', { a: 'middle', f: '#555' }));
+          h += L(3, 5, R(486, 134, 214, 80, '#f4f6f9', { s: '#c9d1da', sw: 1, r: 8 }) + T(494, 152, 12, 'なぜ特徴量で富を予測できる？', { b: 1 }) + T(494, 171, 11, '例：通話数が多い、移動範囲が広い') + T(494, 187, 11, '→ 仕事や取引が活発で、収入が') + T(494, 203, 11, '　高い傾向があるかもしれない。'));
+          h += L(3, 3, '<line x1="378" y1="108" x2="478" y2="88" stroke="#1f3a5f" stroke-width="2.5" marker-end="url(#bkAmpArr)"/>' + T(418, 86, 12, '学習', { f: '#1f3a5f', b: 1 }));
+          h += L(4, 4, '<line x1="500" y1="123" x2="380" y2="215" stroke="#cc7d48" stroke-width="2.5" marker-end="url(#bkAmpArr)"/>' + T(452, 178, 12, '予測', { f: '#cc7d48', b: 1 }));
+          var map = '';
+          for (var i = 0; i < 4; i++) for (var j = 0; j < 4; j++) map += R(500 + j * 36, 152 + i * 36, 34, 34, '#2f7f6a', { op: (((i * 5 + j * 3) % 6) + 1) / 7.5 });
+          h += L(6, 9, '<line x1="446" y1="222" x2="494" y2="222" stroke="#555" stroke-width="2.5" marker-end="url(#bkAmpArr)"/>' + T(450, 214, 12, '集計', { f: '#555', b: 1 }) + T(500, 144, 12, '推定された富（居住地ごと）', { b: 1 }) + map + T(652, 205, 13, '≒ DHS', { b: 1 }) + T(652, 222, 10, 'ゴールド', { f: '#555' }) + T(652, 235, 10, 'スタンダード', { f: '#555' }));
+          return h;
+        }
+        function init(root) {
+          if (root.getAttribute('data-ready')) return;
+          root.setAttribute('data-ready', '1');
+          var svg = root.querySelector('svg'); svg.innerHTML = build();
+          var groups = svg.querySelectorAll('.bk-l');
+          var title = root.querySelector('.bk-cap-t'), desc = root.querySelector('.bk-cap-d');
+          var prev = root.querySelector('[data-act=prev]'), next = root.querySelector('[data-act=next]'), play = root.querySelector('[data-act=play]');
+          var dotsBox = root.querySelector('.bk-dots'), dots = [], cur = 1, timer = null;
+          for (var k = 1; k <= N; k++) (function (k) {
+            var b = document.createElement('button'); b.type = 'button'; b.textContent = k; b.setAttribute('aria-label', 'ステップ' + k);
+            b.onclick = function () { stop(); go(k); }; dotsBox.appendChild(b); dots.push(b);
+          })(k);
+          function go(s) {
+            cur = s;
+            for (var i = 0; i < groups.length; i++) { var g = groups[i]; g.style.opacity = (s >= +g.getAttribute('data-from') && s <= +g.getAttribute('data-to')) ? 1 : 0; }
+            title.textContent = STEPS[s - 1][0]; desc.textContent = STEPS[s - 1][1];
+            dots.forEach(function (d, i) { d.setAttribute('aria-current', i + 1 === s ? 'true' : 'false'); });
+            prev.disabled = s === 1; next.disabled = s === N;
+          }
+          function stop() { if (timer) { clearInterval(timer); timer = null; } play.textContent = '▶ 自動再生'; }
+          prev.onclick = function () { stop(); if (cur > 1) go(cur - 1); };
+          next.onclick = function () { stop(); if (cur < N) go(cur + 1); };
+          play.onclick = function () {
+            if (timer) { stop(); return; }
+            if (cur === N) go(1);
+            play.textContent = '■ 停止';
+            timer = setInterval(function () { if (cur < N) go(cur + 1); else stop(); }, 3000);
+          };
+          go(1);
+        }
+        var all = document.querySelectorAll('.bk-amp');
+        for (var q = 0; q < all.length; q++) init(all[q]);
+      })();
+      </script>
+    </figure>
+    ````
+
+    この研究が示すレシピは、**材料2つ・手順2つ**で表せる。材料は「広いが薄いビッグデータ」と「狭いが厚い調査」、手順は「①両方に含まれる人で予測モデルを作る」「②そのモデルで全員の回答を補完する」である。
   vocab:
     - {term: "matrix", gloss: "行列"}
 - id: 18
